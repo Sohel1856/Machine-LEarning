@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>University Admission Form</title>
+  </head>
+  <body>
+    <p>
+      The <abbr title="World Health Organization">WHO</abbr> was founded in
+      1948.
+    </p>
+    <p><cite>Hamlet</cite> by Shakespeare</p>
+    <address>Written by Sohel, Dhaka.</address>
+    <h2>University Admission Form</h2>
+
+    <form>
+      <label>Full Name:</label><br />
+      <input type="text" name="name" required /><br /><br />
+
+      <label>Date of Birth:</label><br />
+      <input type="date" name="dob" required /><br /><br />
+
+      <label>Gender:</label><br />
+      <input type="radio" name="gender" value="Male" /> Male
+      <input type="radio" name="gender" value="Female" /> Female
+      <input type="radio" name="gender" value="Other" /> Other<br /><br />
+
+      <label>Email:</label><br />
+      <input type="email" name="email" /><br /><br />
+
+      <label>Mobile Number:</label><br />
+      <input type="tel" name="mobile" required /><br /><br />
+
+      <label>Address:</label><br />
+      <textarea name="address" rows="3" cols="30"></textarea><br /><br />
+
+      <label>Department Name:</label><br />
+      <select required>
+        <option>--Select Department--</option>
+        <option>Computer Science</option>
+        <option>Electrical Engineering</option>
+        <option>Business Administration</option>
+        <option>English</option></select
+      ><br /><br />
+
+      <label>Upload Photo:</label><br />
+      <input type="file" accept="image/*" /><br /><br />
+
+      <input type="submit" />
+      <input type="reset" />
+    </form>
+  </body>
+</html>
